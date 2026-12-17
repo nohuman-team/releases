@@ -3,12 +3,12 @@
 Installers for the noHuman Team desktop app. This repository holds **only built
 releases**; the source code is not published here.
 
-## Download: version 5.17.0
+## Download: version 5.17.1
 
 | System | Download |
 |---|---|
-| macOS, Apple silicon (M1 and later) | [nohuman-team-5.17.0-mac-arm64.dmg](https://github.com/nohuman-team/releases/releases/download/v5.17.0/nohuman-team-5.17.0-mac-arm64.dmg) |
-| macOS, Intel | [nohuman-team-5.17.0-mac-x64.dmg](https://github.com/nohuman-team/releases/releases/download/v5.17.0/nohuman-team-5.17.0-mac-x64.dmg) |
+| macOS, Apple silicon (M1 and later) | [nohuman-team-5.17.1-mac-arm64.dmg](https://github.com/nohuman-team/releases/releases/download/v5.17.1/nohuman-team-5.17.1-mac-arm64.dmg) |
+| macOS, Intel | [nohuman-team-5.17.1-mac-x64.dmg](https://github.com/nohuman-team/releases/releases/download/v5.17.1/nohuman-team-5.17.1-mac-x64.dmg) |
 | Windows 10 and 11 | [nohuman-team-5.16.0-win-x64.exe](https://github.com/nohuman-team/releases/releases/download/v5.16.0/nohuman-team-5.16.0-win-x64.exe) · version 5.16.0 (latest for Windows) |
 
 All versions and release notes: [Releases](https://github.com/nohuman-team/releases/releases).
